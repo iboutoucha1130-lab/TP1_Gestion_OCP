@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Controller">
+    <top>
+        <VBox alignment="CENTER" spacing="10" style="-fx-background-color: #2c3e50; -fx-padding: 20;">
+            <Label text="Gestion des Salaires - OCP" textFill="white">
+                <font>
+                    <Font name="System Bold" size="24.0" />
+                </font>
+            </Label>
+        </VBox>
+    </top>
+    
+    <center>
+        <VBox spacing="20" style="-fx-padding: 20;">
+            <GridPane hgap="15" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="120" prefWidth="120" />
+                    <ColumnConstraints minWidth="300" prefWidth="300" />
+                </columnConstraints>
+                
+                <Label text="Nom :" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtName" promptText="Nom de l'employé" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                
+                <Label text="Âge :" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtAge" promptText="Âge" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                
+                <Label text="Date d'entrée :" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtDate" promptText="YYYY-MM-DD" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                
+                <Label text="Type d'employé :" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <ComboBox fx:id="comboProducteur" prefWidth="300" promptText="Sélectionner le type" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                
+                <Label text="Valeur :" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtValue" promptText="CA / Unités / Heures" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            </GridPane>
+            
+            <HBox alignment="CENTER" spacing="15">
+                <Button text="Ajouter" onAction="#ajouterAction" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20;" />
+                <Button text="Modifier" onAction="#modifierAction" style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20;" />
+                <Button text="Supprimer" onAction="#supprimerAction" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20;" />
+                <Button text="Afficher" onAction="#afficherAction" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20;" />
+                <Button text="Salaire Moyen" onAction="#salaireMoyenAction" style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20;" />
+            </HBox>
+            
+            <TableView fx:id="table" prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="60" />
+                    <TableColumn fx:id="colName" text="Nom" prefWidth="200" />
+                    <TableColumn fx:id="colAge" text="Âge" prefWidth="80" />
+                    <TableColumn fx:id="colDate" text="Date d'entrée" prefWidth="120" />
+                    <TableColumn fx:id="colSalary" text="Salaire (Dhs)" prefWidth="150" />
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+    
+    <padding>
+        <Insets bottom="10" left="10" right="10" top="10" />
+    </padding>
+</BorderPane>

@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            "mainClass": "application.Main",
+            "projectName": "TP1_Gestion_OCP_922e10c6",
+            "vmArgs": "--module-path C:\\javafx-sdk-25.0.1\\lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}

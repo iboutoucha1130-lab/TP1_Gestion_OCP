@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "scenebuilder.path": "C:\\Users\\kenne\\AppData\\Local\\SceneBuilder\\SceneBuilder.exe"
+}
